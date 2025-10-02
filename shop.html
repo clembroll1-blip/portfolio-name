@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="fr" class="shop">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boutique | Portfolio</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/nav.css">
+  <script src="assets/nav.js" defer></script>
+  <style>
+    body{background:#111;color:#fff;}
+    .shop-wrap{padding:20px;max-width:1100px;margin:0 auto;}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;}
+    .card{border:1px solid #444;border-radius:12px;padding:15px;background:rgba(255,255,255,0.04);box-shadow:0 10px 30px rgba(0,0,0,0.4);}
+    .card h3{margin:10px 0;}
+    .btn{padding:10px 16px;border:none;border-radius:8px;background:#e67e22;color:#fff;cursor:pointer;}
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+    <ul>
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="fresques.html">Fresques</a></li>
+      <li><a href="toiles.html">Toiles</a></li>
+      <li><a href="custom.html">Customisation</a></li>
+      <li><a href="shop.html" class="active">Boutique</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="about.html">À propos</a></li>
+    </ul>
+  </nav>
+
+  <div class="shop-wrap">
+    <h1>Boutique</h1>
+    <div class="grid">
+      <div class="card">
+        <img src="assets/toile1.jpg" style="width:100%;border-radius:8px">
+        <h3>Tableau original</h3>
+        <p>1200 €</p>
+        <button class="btn">Ajouter au panier</button>
+      </div>
+      <div class="card">
+        <img src="assets/custom1.jpg" style="width:100%;border-radius:8px">
+        <h3>Custom sneakers</h3>
+        <p>250 €</p>
+        <button class="btn">Ajouter au panier</button>
+      </div>
+      <div class="card">
+        <img src="assets/toile2.jpg" style="width:100%;border-radius:8px">
+        <h3>Print limité</h3>
+        <p>80 €</p>
+        <button class="btn">Ajouter au panier</button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr" class="custom">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customisation | Portfolio</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/nav.css">
+  <script src="assets/nav.js" defer></script>
+  <style>
+    body{background:#111;color:#fff;}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;padding:20px;}
+    .grid img{width:100%;border-radius:12px;transition:transform .3s;cursor:pointer;}
+    .grid img:hover{transform:scale(1.05);}
+    .cta{padding:2rem;text-align:center;}
+    .cta button{padding:15px 30px;font-size:1.2rem;background:#2ecc71;color:#fff;border:none;border-radius:8px;cursor:pointer;box-shadow:0 10px 20px rgba(0,0,0,0.4);}
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+    <ul>
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="fresques.html">Fresques</a></li>
+      <li><a href="toiles.html">Toiles</a></li>
+      <li><a href="custom.html" class="active">Customisation</a></li>
+      <li><a href="shop.html">Boutique</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="about.html">À propos</a></li>
+    </ul>
+  </nav>
+
+  <h1 style="text-align:center;padding:20px;">Customisation sur mesure</h1>
+  <div class="grid">
+    <img src="assets/custom1.jpg">
+    <img src="assets/custom2.jpg">
+    <img src="assets/custom3.jpg">
+  </div>
+  <div class="cta">
+    <p>Un projet unique en tête ? Décrivez votre idée et lançons la création ensemble.</p>
+    <button onclick="window.location.href='contact.html'">Demander un projet personnalisé</button>
+  </div>
+</body>
+</html>

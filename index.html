@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr" class="home">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio Immersif</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/nav.css">
+  <script src="assets/nav.js" defer></script>
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+    <ul>
+      <li><a href="index.html" class="active">Accueil</a></li>
+      <li><a href="fresques.html">Fresques</a></li>
+      <li><a href="toiles.html">Toiles</a></li>
+      <li><a href="custom.html">Customisation</a></li>
+      <li><a href="shop.html">Boutique</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="about.html">À propos</a></li>
+    </ul>
+  </nav>
+
+  <!-- Vidéo plein écran -->
+  <video autoplay muted loop id="bg-video">
+    <source src="assets/video.mp4" type="video/mp4">
+  </video>
+
+  <!-- Sections verticales cliquables -->
+  <div class="sections">
+    <div class="section" onclick="window.location.href='fresques.html'">Fresques</div>
+    <div class="section" onclick="window.location.href='toiles.html'">Toiles</div>
+    <div class="section" onclick="window.location.href='custom.html'">Customisation</div>
+    <div class="section" onclick="window.location.href='shop.html'">E-boutique / Contact</div>
+  </div>
+
+  <!-- Trailer flottant -->
+  <div class="trailer">
+    <video controls>
+      <source src="assets/trailer.mp4" type="video/mp4">
+    </video>
+  </div>
+</body>
+</html>

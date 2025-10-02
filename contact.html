@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr" class="contact">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Portfolio</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/nav.css">
+  <script src="assets/nav.js" defer></script>
+  <style>
+    body{background:#222;color:#fff;display:flex;justify-content:center;align-items:center;min-height:100vh;}
+    .contact-box{background:rgba(0,0,0,0.7);padding:30px;border-radius:12px;width:90%;max-width:520px;box-shadow:0 10px 30px rgba(0,0,0,0.6);}
+    input,textarea{width:100%;padding:12px;margin:10px 0;border:none;border-radius:8px;}
+    button{padding:12px 20px;background:#3498db;color:#fff;border:none;border-radius:8px;cursor:pointer;}
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+    <ul>
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="fresques.html">Fresques</a></li>
+      <li><a href="toiles.html">Toiles</a></li>
+      <li><a href="custom.html">Customisation</a></li>
+      <li><a href="shop.html">Boutique</a></li>
+      <li><a href="contact.html" class="active">Contact</a></li>
+      <li><a href="about.html">À propos</a></li>
+    </ul>
+  </nav>
+
+  <div class="contact-box">
+    <h2>Contactez-moi</h2>
+    <form action="#" onsubmit="alert('Ce formulaire est une démo. Connectez-le à un backend pour envoyer des emails.'); return false;">
+      <input type="text" name="name" placeholder="Votre nom" required>
+      <input type="email" name="email" placeholder="Votre email" required>
+      <textarea name="message" placeholder="Votre message" rows="5"></textarea>
+      <button type="submit">Envoyer</button>
+    </form>
+  </div>
+</body>
+</html>

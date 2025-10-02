@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr" class="about">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>À propos | Portfolio</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/nav.css">
+  <script src="assets/nav.js" defer></script>
+  <style>
+    body,html{margin:0;padding:0;height:100%;font-family:sans-serif;color:#fff;}
+    .hero{background:url('assets/about-bg.jpg') center/cover no-repeat;height:100vh;display:flex;align-items:center;justify-content:center;position:relative;}
+    .overlay{background:rgba(0,0,0,0.6);padding:2rem;border-radius:12px;max-width:640px;text-align:center;animation:fadeIn 1.2s ease;}
+    .overlay img{width:120px;height:120px;border-radius:50%;margin-bottom:1rem;border:3px solid #fff;}
+    h1{margin-bottom:1rem;} p{line-height:1.6;margin-bottom:1rem;}
+    @keyframes fadeIn{from{opacity:0;transform:translateY(30px);}to{opacity:1;transform:translateY(0);}}
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <div class="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+    <ul>
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="fresques.html">Fresques</a></li>
+      <li><a href="toiles.html">Toiles</a></li>
+      <li><a href="custom.html">Customisation</a></li>
+      <li><a href="shop.html">Boutique</a></li>
+      <li><a href="contact.html">Contact</a></li>
+      <li><a href="about.html" class="active">À propos</a></li>
+    </ul>
+  </nav>
+
+  <div class="hero">
+    <div class="overlay">
+      <img src="assets/portrait.jpg" alt="Photo artiste">
+      <h1>À propos de moi</h1>
+      <p>Je suis un artiste passionné par la fresque, la toile et la customisation. Chaque création est une immersion visuelle.</p>
+      <p>Contactez-moi pour des projets personnels ou professionnels.</p>
+    </div>
+  </div>
+</body>
+</html>
